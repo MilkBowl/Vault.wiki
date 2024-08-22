@@ -24,9 +24,13 @@ Psych0Dev: Hello
 So no docs T-T (NextDevv 5.20.24)
 
 -----
-# **GreeNyTM was here! 8.22.24**
+# **GreeNyTM was here! 22.8.24**
 -----
 
 -----
 # **Leon-JavaScript was here! 22.08.2024** :D
+-----
+
+-----
+# **I was here! 11.9.1945** :D
 -----
