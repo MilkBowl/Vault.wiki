@@ -28,5 +28,5 @@ So no docs T-T (NextDevv 5.20.24)
 -----
 
 -----
-# **Leonie-JavaScript was here! 22.08.2024** :D
+# **Leon-JavaScript was here! 22.08.2024** :D
 -----
