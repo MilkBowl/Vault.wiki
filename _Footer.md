@@ -34,3 +34,7 @@ So no docs T-T (NextDevv 5.20.24)
 -----
 # **I was here! 11.9.1945** :D
 -----
+
+-----
+# **"wtf lol" - Fotoh 9/3/2024**
+-----
