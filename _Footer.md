@@ -1,4 +1,4 @@
-DangerMage was also here on 2025-03-21
+DangerMage was also here on 2025-03-21 (btw I found the java docs: https://milkbowl.github.io/VaultAPI/)
 
 SmallXY Here  2025~
 :P
